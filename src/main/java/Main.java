@@ -20,6 +20,4 @@ public class Main {
     }
 }
 
-git status
-git commit -m "Agrega la clase Estudiante y el programa principal"
 
