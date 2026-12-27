@@ -18,9 +18,7 @@ public class Main {
         Estudiante e1 = new Estudiante("Jahaira Galeas", "Tecnologias de la Informacion");
         e1.mostrarInformacion();
     }
-    public static void main (String [] args){
-    Estudiante e2=new Estudiante("Galeas");
-    e2.mostrarInformacion();
+    
 }
 
 
